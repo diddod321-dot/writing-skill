@@ -1,2 +1,2 @@
-# -writing-skill
+# writing-skill
 Use all of skill
