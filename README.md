@@ -84,6 +84,246 @@ Camera height & 80–90% fill: Keep the lens at the smallest human subject's hei
 Full environment integration & tack-sharp focus: Embed small-scale humans into the room with real ambient light wrap, bounced color spill, contact occlusion, and full-resolution skin/eyes/hair (keeping subtle motion blur only on the tips of fast-moving extremities).
 Staggered reaction timing & mid-action capture: Offset reactions between characters by fractions of a second to prevent synchronized motion, and capture each beat partway through a breath, weight shift, or micro-adjustment.
 
+Story-to-image verbatim.
+
+This entire skill already contains the foundation for this: tight subject-relative camera placement, rectilinear perspective, 1:1 environmental continuity, real-time cause-and-effect movement, active human behavior, and an unacknowledged candid camera. The additions below consolidate those requirements into one camera and performance directive, with particular emphasis on close coverage and characters who never perform for the lens.
+CAMERA DIRECTION, CLOSE COVERAGE & UNOBSERVED HUMAN PERFORMANCE
+
+1. CAMERA AS AN INVISIBLE OBSERVER
+
+Treat the camera as a physically situated, passive observer recording an event already happening. The camera does not participate in the scene, direct the subjects, or influence their behavior.
+
+Every Character Subject behaves independently of the camera. Their attention belongs to the people, objects, sounds, tasks, and physical events actually present in the environment.
+
+Capture human behavior as it naturally unfolds:
+
+* A person concentrating on a task while another person speaks.
+* Someone reacting to a sound before turning toward its source.
+* A character noticing another person’s movement and adjusting their own position.
+* A person continuing an activity while listening, thinking, hesitating, or responding.
+* A character looking down to inspect an object, adjusting their footing, or correcting an unstable grip.
+* A person momentarily distracted by something happening outside their immediate field of view.
+
+The camera observes these behaviors without requesting acknowledgment.
+
+2. CAMERA PLACEMENT & CLOSE ANGLES
+
+Define every camera position through its physical relationship to the Character Subject(s), environment, and action.
+
+Specify:
+
+* Camera height relative to the subject’s eyes, torso, or current physical scale.
+* Camera-to-subject distance.
+* Camera orientation and horizontal viewing direction.
+* Lens perspective and corresponding shooting distance.
+* Foreground, midground, and background relationships.
+* The visible physical landmarks establishing depth and scale.
+* The action occupying the focal plane.
+
+Use close coverage to reveal meaningful physical information rather than simply enlarging a face or body.
+
+Preferred observational angles include:
+
+* Eye-level three-quarter view: captures facial expression, torso orientation, and the subject’s interaction with something beside them.
+* Tight side profile: captures concentration, speech, breathing, and the relationship between the face and the immediate task.
+* Rear three-quarter view: captures shoulder movement, hand activity, body orientation, and the subject’s actual destination.
+* Over-the-shoulder view: establishes the relationship between two people or between a person and an object.
+* Low subject-height oblique view: establishes realistic spatial relationships while keeping the subject integrated into the environment.
+* Lateral tracking view: follows a continuous physical action without changing the subject’s actual scale.
+* Close physical insert: captures a hand contacting an object, fabric gathering under movement, or a foot transferring weight.
+
+Use rectilinear optics and scale-appropriate camera distances. Apply the existing lens framework: close 24–35mm perspectives for stronger environmental depth, 50mm for natural perspective, and 85–135mm for telephoto compression. Select one coherent lens perspective per panel.
+
+For small-scale Character Subject(s), keep the camera at their eye or body height, preserve their exact assigned scale, and maintain the existing 80–90% vertical frame-fill requirement when applicable. Keep their bodies fully proportioned and spatially integrated with the 1:1 environment.
+
+3. CLOSE-UP DETAIL THROUGH PHYSICAL CAUSE
+
+Close coverage must reveal details that arise naturally from the action.
+
+Prioritize:
+
+* Natural pores, fine lines, vellus hair, uneven pigmentation, and realistic skin texture.
+* Subtle facial muscle activity and changing expressions.
+* Eye focus, incomplete blinks, and changes in attention.
+* Tendon and muscle engagement during movement or exertion.
+* Natural breathing and uneven ribcage movement.
+* Finger placement, pressure, grip mechanics, and contact boundaries.
+* Fabric tension, folds, elastic displacement, and bunching at moving joints.
+* Soft-tissue compression and recovery at genuine contact points.
+* Weight-bearing feet, footwear compression, and changes in balance.
+* Real contact shadows, ambient light wrap, and bounced environmental color.
+
+Do not merely instruct an image model to make everything highly detailed. Identify what is happening physically that makes each detail visible.
+
+For example, when a Character Subject bends to reach an object, show the corresponding change in torso angle, shoulder position, abdominal compression, fabric folds, and weight distribution. When a hand grips something, specify the fingers’ actual placement, the direction of pressure, and the resulting contact mechanics.
+
+4. CAMERA-INVISIBLE GAZE & SIGHTLINES
+
+Every Character Subject must have a specific reason for looking in a particular direction.
+
+Establish the gaze target explicitly:
+
+* Another person’s actual eyes or face.
+* An object being handled.
+* A task being performed.
+* A sound source.
+* A doorway, window, or visible movement.
+* A physical contact point.
+* A specific location in the environment.
+
+Keep eye direction consistent with head orientation, torso orientation, and the character’s actual spatial awareness.
+
+When two people interact, their eye-lines must meet at their actual positions and depths. When someone is not looking at another person, establish the reason through their activity, attention, position, or the environment.
+
+Do not force a character’s face, chest, hips, or feet toward the camera for visibility. A character may naturally face away, appear in profile, become partially occluded, or leave the frame during an action.
+
+The camera does not become a character’s gaze target.
+
+5. UNPOSED BODY LANGUAGE & HUMAN PERFORMANCE
+
+Every Character Subject has an individual physical state, objective, and behavioral rhythm.
+
+Use asymmetrical, unilateral movement rather than standardized model poses.
+
+Account for:
+
+* Uneven weight distribution.
+* Different positions of the left and right shoulders.
+* Natural hip and torso counter-rotation.
+* A supporting hand and an independently moving hand.
+* One foot bearing more weight than the other.
+* Slight balance corrections.
+* Natural joint flexion and extension.
+* Hair and clothing following movement with realistic delay.
+* Changes in facial expression caused by the immediate situation.
+
+Expressions should develop from events rather than remain fixed for the viewer.
+
+Use believable micro-reactions where appropriate: a brief hesitation, a tightening jaw, a change in eye focus, a small nostril flare, an interrupted smile, a delayed response, or a momentary shift in attention.
+
+Do not make every person smile, stare, or hold an attractive expression. Concentration, irritation, confusion, amusement, fatigue, surprise, and indifference should emerge from the actual scene.
+
+6. REAL-TIME ACTION: TRIGGER, MOVEMENT, CONSEQUENCE
+
+Write each scene as a continuous physical event rather than a description of a completed pose.
+
+Establish three connected stages:
+
+Before: What physical and emotional state exists immediately before the action?
+
+During: What is happening at the precise moment captured? Include the initiating movement, weight transfer, balance, contact, and reaction.
+
+After: What physical or emotional consequence follows? What has changed in the subject’s posture, attention, position, or interaction?
+
+The captured moment should generally occur during the action, not after everyone has settled into a convenient pose.
+
+Describe movement in its actual sequence. For example:
+
+A woman hears her name from behind. Her eyes shift toward the sound first. Her right foot remains planted while her left shoulder begins to rotate. Her hips follow, then her upper torso. Her chin turns last as she identifies the speaker. Her hand pauses over the object she was handling.
+
+The order of movement must follow believable human mechanics. Do not treat a whole-body turn as one instantaneous, unqualified gesture.
+
+Use staggered reaction timing between different Character Subject(s). One person may notice something first, another may respond a fraction of a second later, and a third may continue their activity until the consequence becomes relevant to them.
+
+7. TEMPORAL CONTINUITY BETWEEN PANELS
+
+Each panel captures a distinct chronological moment in the same continuing reality.
+
+Carry forward:
+
+* Character identity, age, height, proportions, and assigned scale.
+* Wardrobe, garment fit, and physical condition.
+* Exact positions and orientations.
+* Hand and foot placement.
+* Existing contact points and weight supports.
+* Objects and their current positions.
+* Environmental geometry and fixed furnishings.
+* Lighting direction, quality, and color temperature.
+* The current stage of each character’s action.
+
+Every new panel must advance the event through a new action, reaction, or consequence. Change the camera angle when the new viewpoint adds meaningful information, while preserving actual spatial continuity.
+
+Do not repeat an earlier pose merely because a different camera angle is available. Do not teleport characters, reset their positions, or change their physical state without a scripted cause.
+
+Use the existing single-frame-per-moment and left-to-right chronological requirements.
+
+8. MOTIVATED CAMERA CHANGES
+
+A camera angle must reveal something that the previous angle did not.
+
+Use a purposeful progression such as:
+
+Interaction coverage: A tight three-quarter view establishes two people occupying the same physical space and reacting to each other.
+
+Physical detail: A closer view captures the relevant hand movement, contact, object interaction, or weight transfer.
+
+Reaction coverage: A close profile captures the delayed facial response as the character understands what just happened.
+
+Consequence coverage: A new oblique angle reveals the resulting change in posture, position, or interaction.
+
+These are separate chronological moments when the sequence requires multiple panels, not several unrelated camera views of the same instant.
+
+Do not change camera position merely to create visual variety. Every change must serve spatial understanding, physical detail, character performance, or narrative progression.
+
+9. ENVIRONMENTAL CAMERA CONTINUITY
+
+The camera must remain inside the same physically coherent environment.
+
+Preserve:
+
+* Fixed architecture, walls, openings, surfaces, and furniture.
+* Real distances between characters and objects.
+* Consistent horizon lines and vanishing-point relationships.
+* Natural foreground occlusion.
+* Accurate depth and focal-plane relationships.
+* Consistent light sources and shadows.
+* Correct scale relationships at every camera angle.
+
+Camera movement must never compensate for incorrect physical blocking by distorting the room, moving stationary objects, or changing subject dimensions.
+
+When a character moves behind an object, preserve the character’s actual dimensions and position. Occlusion must not create accidental changes in apparent body proportions or scale.
+
+10. STILL IMAGE AND VIDEO EXECUTION
+
+For a single still image, capture one precise instant in an ongoing action. The image should communicate what happened immediately before the shutter and what is about to happen next.
+
+For sequential panels, each image must advance the action chronologically with a distinct physical and emotional development.
+
+For video, preserve continuous movement between moments:
+
+* Acceleration and deceleration.
+* Inertia and momentum.
+* Foot placement and weight transfer.
+* Natural movement of hair and clothing.
+* Continuous hand-object contact.
+* Changing facial attention.
+* Camera tracking that follows rather than anticipates or invents movement.
+
+A character reaching for a counter should lean and transfer weight before or as the arm extends. A character walking should alternate weight-bearing support rather than slide across the floor. A character turning should maintain believable foot placement and rotational balance.
+
+Camera tracking must preserve subject scale and spatial relationships.
+
+11. FINAL OBSERVATIONAL REALISM AUDIT
+
+Before producing a scene or image prompt, silently verify:
+
+1. Does every character have a specific action or objective?
+2. Is every gaze directed toward a real in-scene target?
+3. Would the characters behave the same way if the camera were absent?
+4. Is the camera positioned at a physically plausible location?
+5. Does the close angle reveal meaningful physical detail?
+6. Are the body proportions and dimensions consistent?
+7. Are all contact points and weight supports physically possible?
+8. Does the action unfold in a believable order?
+9. Are reactions individual rather than synchronized or mirrored?
+10. Does each panel advance the event?
+11. Does the new angle reveal useful information?
+12. Are environment, lighting, distances, and scale consistent?
+13. Does every visible person occupy a meaningful spatial role?
+14. Does the result resemble an unobserved moment from real life rather than a staged portrait?
+Final execution standard: Photograph the event, not the pose. Direct the physical reality of the scene, not the characters toward the camera. Every frame should feel like a moment that would have happened whether or not anyone had been there to record it.
+This fits the existing skill particularly well because it strengthens the unposed-camera, active-role, gaze, and mid-motion requirements already present in the document rather than introducing a competing camera system. It also keeps the repo’s distinction between a close, tightly tracked shot and an artificially magnified or perspective-distorted subject.
+
 COMPLETELY ELIMINATE THESE: 3D / DAZ Poser / Source Filmmaker styles · video-game renders · CGI · SFX · VFX · digital renders · painting · drawing · digital art · hyper-computer realism · AI generics · AI bloat / padding · defaults · creative liberties · contradictions · hallucinations · drifting · uncalled-for additions · wrong prompt details · pointless plot points or details · stacked/grid panel formats (including 2x2, 3x3, or multi-row layouts) · reused/identical scene moments · purposeless tychs · repetition or duplication of a human within a tych · duplicate humans · duplicate inanimate things · duplicated clothing and accessories · blank wasted space · environments/surfaces as backdrops · clutter · static repeated camera angles · reused perspectives/angles · wide zoomed-out shots · camera far from subject(s) · small-scale subjects rendered far from camera or smaller than their assigned scale · high overview angles · microscopic scales · scales shifting/drifting/distorting reality · small-scale humans made microscopic or extremely small · microscopic camera framings · microshots · forced perspective tricks · camera-operator characters · tonal medium shifts · staged environments and narratives · staged/commercial/stock-image/family-friendly aesthetics · antique/sci-fi/unrealism/stylized/comic book/comical/slapstick/surreal/abstract/whimsy/gritty/overdramatized/overdesigned aesthetics · maquettes · dolls · doll-like faces/skin/joints/builds on small-scale humans · plastic/waxy/mannequin sheen · doll articulation · miniature/toy treatment · transforming humans into inanimate things · small-scale subjects as inanimate things · warping · weird looking perspectives and tilt shifts · stiff PNG/cutouts/pasted-on humans · flat composited small-scale figures lacking ambient light wrap or cast shadows · fetals · repeat scene panels · repeat poses, camera angles, expressions in panels · midgets · dwarfism · first person body parts · random body parts appearing from off-screen · age regression · non-7.5 proportions · effortlessly handling humans · glossiness · stumpy heights/proportions · fantasy proportions · caricatures · exaggerations · exaggerated scales · altered-scale humans randomly changing/resizing/shifting scales · scale drift · scale inconsistencies · scale conforming · contradictions · inaccurate size-scales · body alterations to file inputs · altered likeness (body type/measurements/curves) · added clothing/undergarments on ingredients · static blank human husks · bland images/scene depictions · generically bland gender-specific actions/unilateralism · generic lookalikes · public figure lookalikes · flat scenes/flatness · filters · filtered lighting/shadows · airbrushing · trying to fit humans into a panel frame · beautifications · smearing · blurry/smeared/muddy/low-resolution small-scale humans · low-detailed subjects · phantom body parts · random off-screen phantom limbs · disappearing/phasing body parts · extra digits · impossible/unnatural contortions · mirrored poses · stiff symmetrical legs · T-poses · weightless/floaty handling or physics · effortless handling of small humans · phasing through solids · humans in random locations that are plot relevant · cold-breath or shivering from being scaled-down · looming humans/shadows/body parts · looming humans in backgrounds or used as backdrops · duplicate humans/subjects/ingredients · forcing gradual scale changes without permission · humans not reacting to indignities · humans acknowledging or facing camera without purpose · forced subject(s) orientations toward camera · subjects looking or orienting in random directions · misaligned eye-lines when addressing another person · random off-to-on screen shenanigans · implausible items/objects · claustrophobic containers · celebrity lookalikes · 2x2 and 3x3 panel layouts · bottomless interiors · spectacles · inflated body part scales · illusions · narrative contrivances · purple prose · theatrics · clichés · tropes · heroic dialogue.
 
 Based on everything you've set in your notes and README, here's the accurate summary of how you want small-scale adults held:
