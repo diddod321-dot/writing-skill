@@ -14,3 +14,4 @@ https://github.com/kunchenguid/no-mistakes.git
 https://github.com/modenaxe/awesome-biomechanics.git
 https://github.com/saga-soft/novelWriter.git
 https://github.com/farazBhatti/Human-Body-Measurements-using-Computer-Vision.git
+https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera.git
