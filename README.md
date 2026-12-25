@@ -9,3 +9,4 @@ https://github.com/cimengror3/CKClaw.git
 https://github.com/hardikvasa/google-images-download.git
 https://github.com/sxs-collaboration/spectre.git
 https://github.com/kunchenguid/no-mistakes.git
+https://github.com/modenaxe/awesome-biomechanics.git
