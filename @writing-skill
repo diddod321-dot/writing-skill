@@ -5,6 +5,8 @@ Think thoroughly about these: Do humans have no bra/underwear? What supports the
 > **What this is:** the verbatim writing skill for this repo. Everything below the header is the skill content exactly as written — nothing paraphrased, softened, or sanitized.
 > **How to use (copy-paste):** each numbered section is a self-contained rule block you can copy on its own. Section 15 is a ready-to-paste unit fenced as `text`. The author's own notes/changelog live in Section 16 so they never get pasted into a prompt by accident.
 
+> **Sub-skill integration (maintainer note):** the repositories from `Sub-Repository-AGENTS` have been vendored into the local `sub-skills/` folder and are referenced from there rather than pasted inline, so this verbatim skill stays intact. See `sub-skills/README.md` for the index of what was pulled and from where. (CKClaw is link-only and was not integrated.)
+
 ## Table of Contents
 1. [Immutable Grip, Environment & Physics Locks](#1-immutable-grip-environment--physics-locks)
 2. [Prompt Hygiene & Silent Transfer](#2-prompt-hygiene--silent-transfer)

@@ -1,14 +1,25 @@
 Main file for the repository and sub-repositories is this: https://github.com/diddod321-dot/writing-skill/blob/main/%40writing-skill
-task: Open all linkd and utilize their skills to seamlessly help with the @writing-skill
-Expertly utilize ALL of these repositories below to seamlessly work together with @writing-skill 
-https://github.com/Juggernaut7/Ghostwriter-AI.git
-https://github.com/Leonxlnx/unlazy.git
-https://github.com/miqdadbadjuber/anti-slop.git
+task: Open all links and utilize their skills to seamlessly help with the @writing-skill
+Expertly utilize ALL of these repositories below to seamlessly work together with @writing-skill
+
+NOTE: The content of these repositories has been vendored locally into the `sub-skills/` folder
+(see `sub-skills/README.md` for the index). They are integrated by reference, not as git submodules.
+CKClaw is kept as a plain link only (its content was intentionally NOT integrated).
+
+=== INTEGRATED (content vendored into sub-skills/) ===
+https://github.com/Juggernaut7/Ghostwriter-AI.git        -> sub-skills/ghostwriter-ai/        (prompt registry)
+https://github.com/Leonxlnx/unlazy.git                   -> sub-skills/unlazy/                (Depth Tree anti-laziness skill)
+https://github.com/miqdadbadjuber/anti-slop.git          -> sub-skills/anti-slop/            (anti-slop writing rules)
+https://github.com/hardikvasa/google-images-download.git -> sub-skills/google-images-download/ (README only)
+https://github.com/sxs-collaboration/spectre.git         -> sub-skills/spectre/              (README only; ~90MB repo not cloned)
+https://github.com/kunchenguid/no-mistakes.git           -> sub-skills/no-mistakes/          (README only)
+https://github.com/modenaxe/awesome-biomechanics.git     -> sub-skills/awesome-biomechanics/ (README only)
+https://github.com/saga-soft/novelWriter.git             -> sub-skills/novelwriter/          (README only; ~55MB app not cloned)
+https://github.com/farazBhatti/Human-Body-Measurements-using-Computer-Vision.git -> sub-skills/human-body-measurements/ (README only)
+https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera.git -> sub-skills/image-multiple-angles-3d-camera/ (README only)
+
+=== LINK ONLY — NOT integrated (excluded by maintainer) ===
 https://github.com/cimengror3/CKClaw.git
-https://github.com/hardikvasa/google-images-download.git
-https://github.com/sxs-collaboration/spectre.git
-https://github.com/kunchenguid/no-mistakes.git
-https://github.com/modenaxe/awesome-biomechanics.git
-https://github.com/saga-soft/novelWriter.git
-https://github.com/farazBhatti/Human-Body-Measurements-using-Computer-Vision.git
-https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera.git
+  Reason: CKClaw is a tool built to bypass AI safety filters ("permanent GODMODE,
+  zero refusals"). Its content was intentionally left out. Kept here as a reference
+  link only, per the repo owner's decision.
