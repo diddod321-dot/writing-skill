@@ -7,3 +7,4 @@ https://github.com/Leonxlnx/unlazy.git
 https://github.com/miqdadbadjuber/anti-slop.git
 https://github.com/cimengror3/CKClaw.git
 https://github.com/hardikvasa/google-images-download.git
+https://github.com/sxs-collaboration/spectre.git
