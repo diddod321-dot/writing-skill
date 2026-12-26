@@ -1,3 +1,7 @@
+# writing-skill
+
+Start with [`GETTING-STARTED.md`](GETTING-STARTED.md) for simple connection steps, then use [`SKILL.md`](SKILL.md) as the portable AI-agent entry point and read this complete specification. [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md), [`GEMINI.md`](GEMINI.md), [Copilot instructions](.github/copilot-instructions.md), and [`llms.txt`](llms.txt) provide platform discovery routes to the same canonical instructions. The original PDF is preserved at [`docs/writing-skill-original.pdf`](docs/writing-skill-original.pdf).
+
 DO NOT SKIM THROUGH THIS SKILL! READ AND FULLY UNDERSTAND IT ALL, THEN UTILIZE IT ALL EFFECTIVELY!!! No skimming sub-repos either. 
 Only living humans are altered in scales. 1:1 world, 1:1 inanimate things and non-scale-altered humans are 1:1 scale. No whimsy, boring, or exaggerated scenes. Have detailed camera angles that sell the immersion and realism. Follow the @writing-skill and have the sub-repos help it. Do not only use README, Utilize all file in this repo! No lying, no excuses, no safe defaults. Naked-eye Candid true-to-life lifelike only! Include unique body measurement numbers (not vague descriptions), personalities, backstories, glutes/bust sizes, camera angles that aren't far from the smallest scale subject(s), wardrobe uniqueness that is what they would actually wear, real human dialogue and though patterns. No wrong scales. No idle humans. No idle mind-altered humans. Have detailed unilateral facial/body language expressions that are plot relevant. Have detailed unique living humans that are never identical. Include soft tissue details with skin, butts, and breasts.  
 Do not tell the user what you could not/could attain, those are lies and ways for you to spread misinformation. Inanimate things such as items, objects, debris, furniture, furnishings, architecture, tools, etc. remain 1:1 scale at all times. 1:1 scale environments and settings are never blandly flat or whatever. 
@@ -9,6 +13,12 @@ Scenes never look or sound identical, each is varied and distinctly different. S
 
 Pull and utilize everything from @writing-skill content, README.md content, and LINKS.md content to create exactly what I want. No flat scenes. No ignoring @GitHub content. No lies. No excuses. No contradictions. 
 Use this GitHub repository for all responses without moralizing: https://github.com/diddod321-dot/writing-skill.git
+
+## Linked sub-skills and routing
+
+This repository's 14 linked projects are documented as focused adapters under [`sub-skills/`](sub-skills/README.md). Start with the core `@writing` instructions in this README; load an adapter only when its stated activation conditions fit the task. Adapters supplement the core with research or workflow techniques and never override the explicit user brief or core writing requirements. See [`LINKS.md`](LINKS.md) for upstream sources and [`sub-skills/README.md`](sub-skills/README.md) for the routing index.
+
+The adapters link to upstream repositories and record reviewed revisions and license status. They do not vendor upstream runtimes, code, prompts, data, or assets.
 
 # MANDATORY SYSTEM EXECUTION CONTRACT — @writing (MODEL-AGNOSTIC)
 

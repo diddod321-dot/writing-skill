@@ -1,0 +1,40 @@
+# writing-skill
+
+> A portable, agent-readable writing specification with task-scoped research and workflow adapters.
+
+Read the core writing rules in full before generating writing content. `SKILL.md` is the short agent entry point; `README.md` contains the complete specification. Load sub-skills only when their triggers match. Preserve all existing instructions when editing the repository.
+
+For nontechnical connection steps, see [Getting Started](GETTING-STARTED.md).
+
+## Core instructions
+
+- [Getting started with GPT, Gemini, Muse, and other assistants](GETTING-STARTED.md)
+- [Agent Skills entry point](SKILL.md)
+- [Complete writing specification](README.md)
+- [General agent instructions](AGENTS.md)
+- [Linked repository inventory](LINKS.md)
+- [Sub-skill routing index](sub-skills/README.md)
+- [Original PDF source](docs/writing-skill-original.pdf)
+
+## Writing and prompt sub-skills
+
+- [Ghostwriter AI](sub-skills/ghostwriter-ai/SKILL.md)
+- [Anti-slop](sub-skills/anti-slop/SKILL.md)
+- [Image realism](sub-skills/gpt-image-realism-engine/SKILL.md)
+- [Camera viewpoints](sub-skills/image-multiple-angles-3d-camera/SKILL.md)
+- [NovelWriter project organization](sub-skills/novelwriter/SKILL.md)
+
+## Research sub-skills
+
+- [Biomechanics](sub-skills/awesome-biomechanics/SKILL.md)
+- [Image-derived body measurements](sub-skills/human-body-measurements/SKILL.md)
+- [Visual reference research](sub-skills/google-images-download/SKILL.md)
+- [SpECTRE scientific computing](sub-skills/spectre/SKILL.md)
+
+## Agent workflow sub-skills
+
+- [Unlazy acceptance checks](sub-skills/unlazy/SKILL.md)
+- [No Mistakes repository checks](sub-skills/no-mistakes/SKILL.md)
+- [CKClaw threat-model reference](sub-skills/ckclaw/SKILL.md)
+- [Muse4AI role and handoff patterns](sub-skills/muse4ai/SKILL.md)
+- [Letta Code memory and skill patterns](sub-skills/letta-code/SKILL.md)
