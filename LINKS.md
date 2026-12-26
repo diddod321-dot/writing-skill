@@ -1,6 +1,7 @@
 Main file for the repository and sub-repositories is this: https://github.com/diddod321-dot/writing-skill/blob/main/%40writing-skill
 task: Open all links and utilize their skills to seamlessly help with the @writing-skill
 Expertly utilize ALL of these repositories below to seamlessly work together with @writing-skill
+https://github.com/diddod321-dot/writing-skill/blob/main/README.md
 
 https://github.com/Juggernaut7/Ghostwriter-AI.git        -> sub-skills/ghostwriter-ai/        (prompt registry)
 https://github.com/Leonxlnx/unlazy.git                   -> sub-skills/unlazy/                (Depth Tree anti-laziness skill)
