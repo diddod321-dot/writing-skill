@@ -26,7 +26,7 @@ This is the portable entry point for AI tools that support the Agent Skills `SKI
 
 The adapters are optional, task-scoped modules. Loading this entry point does not mean every adapter or upstream repository applies to every request.
 
-# @writing-skill
+# @writing-skill Below
 For Template:
 # Universal Scene Writing & Audit Instructions
 
